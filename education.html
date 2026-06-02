@@ -1,0 +1,116 @@
+<html>
+    <head>
+        <title>WEBSITE</title>
+        <link rel="stylesheet" type="text/css"
+        href="style.css">
+
+</head>
+ <body class="fade-in">
+<div class="menu-btn" onclick="openMenu()">
+    ☰
+</div>
+
+
+<div id="sidebar" class="sidebar">
+
+    <div class="close-btn" onclick="closeMenu()">
+        ✕
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Experience</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="family.html">Family</a>
+    <a href="friend.html">Friend</a>
+    <a href="sport.html">Sport</a>
+
+</div>
+<center>
+
+
+    <a href= "education1_images.html" target="_blank" style="text-decoration: none;">
+    <h3>PRIMARY SCHOOL</h3>
+    </a>
+
+    <a href= "education2_images.html" target="_blank" style="text-decoration: none;">
+    <h3>SECONDARY SCHOOL</h3>
+    </a>
+
+    <a href= "education3_images.html" target="_blank" style="text-decoration: none;">
+    <h3>MALAYSIAN HIGHER SCHOOL CERTIFICATE (STPM)</h3>
+    </a>
+
+   <a href= "education4_images.html" target="_blank" style="text-decoration: none;">
+    <h3>UNIVERSITY</h3>
+    </a>
+  </center>  
+
+  <div class="music">
+    <audio controls autoplay loop>
+        <source src="C:\Users\User\OneDrive\Attachments\WEB DEVELOPMENT\web development\ASSINGMENT\HTML\audio\audio.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<video autoplay muted loop id="bgVideo">
+        <source src="C:\Users\User\OneDrive\Attachments\WEB DEVELOPMENT\web development\ASSINGMENT\HTML\audio\video.mp4" type="video/mp4">
+    </video>
+
+    
+<br>
+<br>
+<center>
+<footer>
+    <a href="https://www.tiktok.com/@rathi.thiagaraja?lang=en" target="_blank">
+        <img src="C:\Users\User\OneDrive\Attachments\WEB DEVELOPMENT\web development\ASSINGMENT\HTML\image\imgtiktok.jpg" alt="TikTok" style="width: 80px; height: 50px;" box-shadow: none; border-radius: 5px;">
+    </a>
+ 
+    <br>
+    <br>
+
+    <a href="https://www.instagram.com/rathithiagaraja/?hl=en" target="_blank">
+        <img src="C:\Users\User\OneDrive\Attachments\WEB DEVELOPMENT\web development\ASSINGMENT\HTML\image\imgingram.jpg" alt="Instagram" style="width:80px; height: 50px;" box-shadow: none; border-radius: 5px;">
+    </a>
+
+</footer>
+</center>
+
+
+<script>
+function toggledGambar(idElemen) {
+    var x = document.getElementById(idElemen);
+    
+    
+    if (x.style.display === "none" || x.style.display === "") {
+        x.style.display = "flex";
+    } else {
+        
+        x.style.display = "none";
+    }
+}
+</script> 
+
+<script>
+function paparGambar() {
+    document.getElementById("info").style.display = "block";
+}
+</script>
+
+
+ <script>
+
+function openMenu(){
+    document.getElementById("sidebar").style.left = "0";
+}
+
+function closeMenu(){
+    document.getElementById("sidebar").style.left = "-250px";
+}
+
+</script> 
+
+
+
+</body>
+</html>
